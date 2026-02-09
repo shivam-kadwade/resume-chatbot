@@ -1,0 +1,102 @@
+[
+  {
+    "id": "basics_summary",
+    "section": "basics",
+    "text": "I am a Full Stack Developer with experience building production-ready web applications using React, FastAPI, and LLM-based systems. I focus on clean architecture, APIs, and user-centric design."
+  },
+  {
+    "id": "basics_location",
+    "section": "basics",
+    "text": "I am based remotely and open to remote work opportunities."
+  },
+  {
+    "id": "skills_frontend",
+    "section": "skills",
+    "text": "My frontend skills include React, JavaScript, HTML, CSS, and Tailwind CSS for building responsive and modern user interfaces."
+  },
+  {
+    "id": "skills_backend",
+    "section": "skills",
+    "text": "My backend experience includes Python, FastAPI, and designing REST APIs for scalable web applications."
+  },
+  {
+    "id": "skills_databases",
+    "section": "skills",
+    "text": "I have worked with databases such as PostgreSQL and vector databases including ChromaDB."
+  },
+  {
+    "id": "skills_ai_ml",
+    "section": "skills",
+    "text": "I have hands-on experience with AI and machine learning concepts such as retrieval-augmented generation, large language models, embeddings, and integrating applications with the Groq API."
+  },
+  {
+    "id": "skills_tools",
+    "section": "skills",
+    "text": "I use tools such as Git for version control, Docker for containerization, and Vercel and Railway for deploying full stack applications."
+  },
+  {
+    "id": "experience_role",
+    "section": "experience",
+    "text": "I work as a Software Engineer at Tech Solutions Inc., where I have been employed from 2022 to the present."
+  },
+  {
+    "id": "experience_backend",
+    "section": "experience",
+    "text": "At Tech Solutions Inc., I developed backend services using Python and FastAPI."
+  },
+  {
+    "id": "experience_frontend",
+    "section": "experience",
+    "text": "At Tech Solutions Inc., I built reusable React components for internal dashboards and web applications."
+  },
+  {
+    "id": "experience_ai",
+    "section": "experience",
+    "text": "At Tech Solutions Inc., I integrated LLM-based features using vector databases and the Groq API."
+  },
+  {
+    "id": "experience_deployment",
+    "section": "experience",
+    "text": "I deployed applications using Docker for containerization and platforms such as Railway and Vercel."
+  },
+  {
+    "id": "project_resume_chatbot_overview",
+    "section": "projects",
+    "text": "I built an AI Resume Chatbot, an interactive chatbot that answers questions based on my resume using retrieval-augmented generation."
+  },
+  {
+    "id": "project_resume_chatbot_tech",
+    "section": "projects",
+    "text": "The AI Resume Chatbot was built using React, FastAPI, ChromaDB, and Groq."
+  },
+  {
+    "id": "project_resume_chatbot_features",
+    "section": "projects",
+    "text": "The AI Resume Chatbot supports resume-aware question answering using vector search, is deployed using a fully free-tier stack, and is designed for recruiter interaction."
+  },
+  {
+    "id": "project_portfolio",
+    "section": "projects",
+    "text": "I built a personal portfolio website using React and deployed it on Vercel to showcase my projects and professional experience."
+  },
+  {
+    "id": "education",
+    "section": "education",
+    "text": "I earned a Bachelor of Science in Computer Science from State University in 2021."
+  },
+  {
+    "id": "preferences_roles",
+    "section": "preferences",
+    "text": "I am interested in backend developer and full stack developer roles."
+  },
+  {
+    "id": "preferences_work_type",
+    "section": "preferences",
+    "text": "I am open to remote and hybrid work arrangements."
+  },
+  {
+    "id": "preferences_availability",
+    "section": "preferences",
+    "text": "I am currently open to full-time and contract opportunities."
+  }
+]

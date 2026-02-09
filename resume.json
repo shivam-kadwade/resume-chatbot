@@ -1,0 +1,70 @@
+{
+  "basics": {
+    "name": "Alex Johnson",
+    "title": "Full Stack Developer",
+    "summary": "Full Stack Developer with experience building production-ready web applications using React, FastAPI, and LLM-based systems. Strong focus on clean architecture, APIs, and user-centric design.",
+    "location": "Remote",
+    "email": "alex.johnson@email.com",
+    "links": {
+      "portfolio": "https://alexjohnson.dev",
+      "github": "https://github.com/alexjohnson",
+      "linkedin": "https://linkedin.com/in/alexjohnson"
+    }
+  },
+
+  "skills": {
+    "frontend": ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
+    "backend": ["Python", "FastAPI", "REST APIs"],
+    "databases": ["PostgreSQL", "ChromaDB"],
+    "ai_ml": ["RAG", "LLMs", "Embeddings", "Groq API"],
+    "tools": ["Git", "Docker", "Vercel", "Railway"]
+  },
+
+  "experience": [
+    {
+      "company": "Tech Solutions Inc.",
+      "role": "Software Engineer",
+      "duration": "2022 - Present",
+      "details": [
+        "Developed backend services using FastAPI and Python.",
+        "Built reusable React components for internal dashboards.",
+        "Integrated LLM-based features using vector databases and Groq.",
+        "Deployed applications using Docker, Railway, and Vercel."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "AI Resume Chatbot",
+      "description": "An interactive chatbot that answers questions based on my resume using RAG.",
+      "tech": ["React", "FastAPI", "ChromaDB", "Groq"],
+      "highlights": [
+        "Resume-aware Q&A using vector search",
+        "Deployed with a fully free-tier stack",
+        "Designed for recruiter interaction"
+      ],
+      "link": "https://alexjohnson.dev/chatbot"
+    },
+    {
+      "name": "Personal Portfolio",
+      "description": "A responsive personal website showcasing projects and experience.",
+      "tech": ["React", "Vercel"],
+      "link": "https://alexjohnson.dev"
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "Bachelor of Science in Computer Science",
+      "year": "2021"
+    }
+  ],
+
+  "preferences": {
+    "roles": ["Backend Developer", "Full Stack Developer"],
+    "work_type": ["Remote", "Hybrid"],
+    "availability": "Open to full-time and contract roles"
+  }
+}
